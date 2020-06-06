@@ -1,5 +1,5 @@
 
-## • Ziel
+## • Ziel des Projekts
 • Mit WoT Technologien umgehen und Inhalte der IoT Vorlesung
 praktisch anwenden und vertiefend verstehen 
 ## • Thema
