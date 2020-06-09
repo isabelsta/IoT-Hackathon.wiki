@@ -1,7 +1,7 @@
-Victor Veal
+Victor Veal (Lead)
 
-Isabel Staaden
+Isabel Staaden (Maskottchen)
 
-Izzet Can Sahpaz
+Izzet Can Sahpaz (Praktikant)
 
-Katrin Schwarz
+Katrin Schwarz (auch dabei)
