@@ -1,4 +1,4 @@
-* [EINLEITUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/EINLEIUNG)
+* [EINFÜHRUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/EINLEIUNG)
 * [TEAMAUFTEILUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/TEAMAUFTEILUNG)
 * [KONZEPTION/ANWENDUNGSIDEE](https://github.com/isabelsta/IoT-Hackathon/wiki/KONZEPTION-ANWENDUNGSIDEE)
 * [VORGEHENPROTOTYPIMPLEMENTIERUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/VORGEHENPROTOTYPIMPLEMENTIERUNG)
