@@ -1,7 +1,7 @@
-Victor Veal (Lead)
+Victor Veal: Dokumentation
 
-Isabel Staaden (Maskottchen)
+Isabel Staaden: Dokumentation
 
-Izzet Can Sahpaz (Praktikant)
+Izzet Can Sahpaz: BMC, VP,
 
-Katrin Schwarz (auch dabei)
+Katrin Schwarz: BMC, VP, Dokumentation
