@@ -10,7 +10,7 @@ Hallo und herzlich Willkommen auf dem Wiki des Projekts "HHZ Lern- und Lehrservi
 
 Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 
-* [EINLEITUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/EINLEIUNG)
+* [EINFÜHRUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/EINFÜHRUNG)
 * [TEAMAUFTEILUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/TEAMAUFTEILUNG)
 * [KONZEPTION/ANWENDUNGSIDEE](https://github.com/isabelsta/IoT-Hackathon/wiki/KONZEPTION-ANWENDUNGSIDEE)
 * [VORGEHENPROTOTYPIMPLEMENTIERUNG](https://github.com/isabelsta/IoT-Hackathon/wiki/VORGEHENPROTOTYPIMPLEMENTIERUNG)
