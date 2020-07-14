@@ -14,5 +14,5 @@ Das Projekt strukturiert sich in die folgend dargestellten Bestandteile:
 * [3. Vorgehen Prototyp Implementierung](https://github.com/isabelsta/IoT-Hackathon/wiki/3.-Vorgehen-Prototyp-Implementierung)
 * [4. Bezug zu den Inhalten der IoT Vorlesung](https://github.com/isabelsta/IoT-Hackathon/wiki/4.-Bezug-zu-den-Inhalten-der-IoT-Vorlesung)
 * [5. Material im Repository](https://github.com/isabelsta/IoT-Hackathon/wiki/5.-Material-im-Repository)
-* [6. IoT ](https://github.com/isabelsta/IoT-Hackathon/wiki/6.-IoT)
+
 
