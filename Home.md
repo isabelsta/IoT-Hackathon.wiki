@@ -1,6 +1,6 @@
 # Q'n'R - Quick and Reactive
 
-Hallo und herzlich Willkommen auf dem Wiki des Projekts "Q'n'R - Quick and Reactive"! Die zugrunde liegende Dokumentation beschränkt sich auf die Darstellung der im Projekt geschaffenen Inhalte. Das Projekt "Q'n'R - Quick and Reactive" wurde im SS20 innerhalb eines eintägigen Hackathons, online durchgeführt. Teammitglieder waren: Victor Veal, Katrin Schwarz, Izzet Can Sahpaz und Isabel Staaden.
+Hallo und herzlich willkommen auf dem Wiki des Projekts "Q'n'R - Quick and Reactive"! Die zugrunde liegende Dokumentation beschränkt sich auf die Darstellung der im Projekt geschaffenen Inhalte. Das Projekt "Q'n'R - Quick and Reactive" wurde im SS20 innerhalb eines eintägigen Hackathons, online durchgeführt. Teammitglieder waren: Victor Veal, Katrin Schwarz, Izzet Can Sahpaz und Isabel Staaden.
 
 ![](https://github.com/isabelsta/IoT-Hackathon/blob/master/Pictures/qandr.PNG)
 
